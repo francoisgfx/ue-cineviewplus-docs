@@ -1,6 +1,7 @@
 ---
 title: The controls bar
 nav_order: 4
+description: "Every control in the CineViewPlus toolbar for Unreal Engine Cinematic Viewports: Fixed Resolution, Pause, Pan and Zoom tools, rulers, eyedropper, downrez and scalability."
 ---
 
 # The controls bar

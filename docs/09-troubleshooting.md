@@ -1,6 +1,7 @@
 ---
 title: Troubleshooting and FAQ
 nav_order: 10
+description: "Fix common CineViewPlus issues in Unreal Engine: missing controls bar, shortcuts, selection, blurry zoom, performance, Movie Render Queue and Play In Editor."
 ---
 
 # Troubleshooting and FAQ

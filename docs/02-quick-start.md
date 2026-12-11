@@ -1,6 +1,7 @@
 ---
 title: Quick start
 nav_order: 3
+description: "Get started with CineViewPlus: open a Cinematic Viewport in Unreal Engine, set a fixed render resolution, then zoom and pan the image in 2D."
 ---
 
 # Quick start

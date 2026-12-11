@@ -1,6 +1,7 @@
 ---
 title: Settings
 nav_order: 8
+description: "CineViewPlus settings in Unreal Engine Editor Preferences: default resolution, Fixed Resolution, Pixel-Exact Zoom, rulers and per-viewport saved values."
 ---
 
 # Settings

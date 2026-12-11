@@ -1,7 +1,19 @@
 # GitHub Pages site for the CineViewPlus user documentation.
 # Built by GitHub on every push to main, with the Just the Docs theme.
 title: CineViewPlus
-description: A fixed-resolution, compositing-style image viewer for Unreal Engine Cinematic Viewports.
+description: "CineViewPlus documentation: an Unreal Engine 5 editor plugin that turns the Cinematic Viewport into a fixed-resolution, compositing-style image viewer with 2D zoom and pan."
+lang: en
+author: François Tarlier
+
+# Social preview image for every page (Open Graph and Twitter cards).
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /docs/images/hero.png
+
+twitter:
+  card: summary_large_image
 url: https://francoisgfx.github.io
 baseurl: /ue-cineviewplus-docs
 
@@ -9,6 +21,8 @@ remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
   - jekyll-remote-theme
   - jekyll-relative-links
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 relative_links:
   enabled: true
@@ -19,8 +33,10 @@ search_enabled: true
 heading_anchors: true
 
 aux_links:
+  "Get it on Fab":
+    - "https://www.fab.com/listings/eff7b59d-3233-4b94-867d-9cb518eef07e"
   "Report an issue":
     - "https://github.com/francoisgfx/ue-cineviewplus-docs/issues/new/choose"
 aux_links_new_tab: true
 
-footer_content: "CineViewPlus documentation. Questions and bugs go to <a href=\"https://github.com/francoisgfx/ue-cineviewplus-docs/issues\">GitHub Issues</a>."
+footer_content: "CineViewPlus documentation. Get the plugin on <a href=\"https://www.fab.com/listings/eff7b59d-3233-4b94-867d-9cb518eef07e\">Fab</a>. Questions and bugs go to <a href=\"https://github.com/francoisgfx/ue-cineviewplus-docs/issues\">GitHub Issues</a>."

@@ -1,6 +1,7 @@
 ---
 title: Keyboard shortcuts
 nav_order: 9
+description: "Default keyboard shortcuts for CineViewPlus in Unreal Engine (fit, zoom to 100%, zoom in and out, pan and zoom tools, rulers, eyedropper) and how to rebind them."
 ---
 
 # Keyboard shortcuts

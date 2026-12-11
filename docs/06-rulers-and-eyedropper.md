@@ -1,6 +1,7 @@
 ---
 title: Rulers and eyedropper
 nav_order: 7
+description: "Pixel rulers and a color eyedropper for the Unreal Engine viewport: read pixel position, float and 8-bit RGB values from the rendered image."
 ---
 
 # Rulers and eyedropper

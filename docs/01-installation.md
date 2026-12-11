@@ -1,6 +1,7 @@
 ---
 title: Installation
 nav_order: 2
+description: "Install CineViewPlus from Fab and enable it in Unreal Engine 5.6, 5.7 or 5.8. Editor-only code plugin for macOS and Windows, with no runtime impact."
 ---
 
 # Installation
@@ -22,7 +23,7 @@ nav_order: 2
 
 ## Install from Fab
 
-1. Add CineViewPlus to your library on [Fab](https://www.fab.com).
+1. Add CineViewPlus to your library from its [Fab page](https://www.fab.com/listings/eff7b59d-3233-4b94-867d-9cb518eef07e).
 2. Open the **Epic Games Launcher** and go to **Unreal Engine > Library**.
 3. Find CineViewPlus under **Fab Library**.
 4. Click **Install to Engine** and choose your engine version.

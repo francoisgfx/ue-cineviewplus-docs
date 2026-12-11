@@ -1,6 +1,7 @@
 ---
 title: Zoom and pan
 nav_order: 6
+description: "Zoom and pan the rendered image in the Unreal Engine Cinematic Viewport, compositing-viewer style, without moving the camera: scroll wheel, middle-mouse pan, pixel-true 100%."
 ---
 
 # Zoom and pan
