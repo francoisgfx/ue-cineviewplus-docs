@@ -18,6 +18,10 @@ defaults:
 
 twitter:
   card: summary_large_image
+
+# Google Search Console ownership check (jekyll-seo-tag outputs the meta tag).
+webmaster_verifications:
+  google: cg8zqwf2xQsEQJrzDpVAyibM4riv5xxT2RJSXJ4GRfQ
 url: https://francoisgfx.github.io
 baseurl: /ue-cineviewplus-docs
 
