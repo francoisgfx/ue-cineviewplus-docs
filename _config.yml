@@ -1,9 +1,13 @@
 # GitHub Pages site for the CineViewPlus user documentation.
 # Built by GitHub on every push to main, with the Just the Docs theme.
-title: CineViewPlus
+title: CineViewPlus – Cinematic Viewport for Unreal Engine
 description: "CineViewPlus documentation: an Unreal Engine 5 editor plugin that turns the Cinematic Viewport into a fixed-resolution, compositing-style image viewer with 2D zoom and pan."
 lang: en
 author: François Tarlier
+
+# The sidebar shows the icon instead of the long title.
+logo: /assets/images/cineviewplus-icon.png
+favicon_ico: /assets/images/cineviewplus-icon.png
 
 # Social preview image for every page (Open Graph and Twitter cards).
 defaults:
