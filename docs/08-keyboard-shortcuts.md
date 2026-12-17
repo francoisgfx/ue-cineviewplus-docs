@@ -1,7 +1,7 @@
 ---
 title: Keyboard shortcuts
-nav_order: 9
-description: "Default keyboard shortcuts for CineViewPlus in Unreal Engine (fit, zoom to 100%, zoom in and out, pan and zoom tools, rulers, eyedropper) and how to rebind them."
+nav_order: 10
+description: "Default keyboard shortcuts for CineViewPlus in Unreal Engine (fit, zoom to 100%, zoom in and out, tools, rulers, eyedropper, snapshots) and how to rebind them."
 ---
 
 # Keyboard shortcuts
@@ -20,6 +20,8 @@ On macOS, **Alt** is the **Option** key.
 | Zoom tool | Alt+Shift+Z |
 | Toggle rulers | Alt+Shift+U |
 | Toggle eyedropper | Alt+Shift+E |
+| Take snapshot | Alt+Shift+S |
+| Compare with the snapshot | Hold Alt+Shift+C |
 
 ## Mouse
 
@@ -33,7 +35,7 @@ On macOS, **Alt** is the **Option** key.
 
 ## Change a shortcut
 
-1. In UE 5.8, go to **Edit > Keyboard Shortcuts**. In UE 5.6 and 5.7, go to **Edit > Editor Preferences > Keyboard Shortcuts**.
+1. In UE 5.8 and later, go to **Edit > Keyboard Shortcuts**. In UE 5.6 and 5.7, go to **Edit > Editor Preferences > Keyboard Shortcuts**.
 2. Search for **CineViewPlus**.
 3. Click a shortcut and press the new keys.
 

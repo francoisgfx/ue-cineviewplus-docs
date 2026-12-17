@@ -1,6 +1,6 @@
 ---
 title: Settings
-nav_order: 8
+nav_order: 9
 description: "CineViewPlus settings in Unreal Engine Editor Preferences: default resolution, Fixed Resolution, Pixel-Exact Zoom, rulers and per-viewport saved values."
 ---
 
@@ -18,11 +18,12 @@ Open **Edit > Editor Preferences > Plugins > CineViewPlus**.
 | **Height** | 1080 | Fixed render height, 1 to 16384 |
 | **Downrez (Screen %)** | 100 | Scene render percentage, 25 to 200 |
 | **Pixel-Exact Zoom** | On | Hard square pixels above 100% zoom |
+| **Always Show Color Info** | Off | Keeps the [color info](06-rulers-and-eyedropper.md#eyedropper) under the image even when the eyedropper is off |
 | **Show Rulers** | Off | Rulers along the top and left of the image |
 
 **Fixed Resolution**, **Width**, **Height**, **Downrez** and **Show Rulers** are under **New Viewer Defaults**. They are the starting values for a Cinematic Viewport used for the first time. After that, each viewport keeps its own values, set from its controls bar.
 
-Settings are saved per user and per project, in the project's `Saved/Config` folder. Changes made from a controls bar are saved automatically, for that viewport only. Each viewport keeps its own on/off state, Fixed Resolution, W x H, Downrez and rulers, also after a restart.
+Settings are saved per user and per project, in the project's `Saved/Config` folder. Changes made from a controls bar are saved automatically, for that viewport only. Each viewport keeps its own on/off state, Fixed Resolution, W x H, Downrez, rulers and color reading (before or after tonemapping), also after a restart.
 
 ## Not saved
 

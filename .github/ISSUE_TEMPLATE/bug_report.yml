@@ -9,7 +9,7 @@ body:
     id: engine
     attributes:
       label: Unreal Engine version
-      options: ["5.6", "5.7", "5.8"]
+      options: ["5.6", "5.7", "5.8", "5.9"]
     validations:
       required: true
   - type: dropdown

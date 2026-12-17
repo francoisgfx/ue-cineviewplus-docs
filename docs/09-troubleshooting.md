@@ -1,6 +1,6 @@
 ---
 title: Troubleshooting and FAQ
-nav_order: 10
+nav_order: 11
 description: "Fix common CineViewPlus issues in Unreal Engine: missing controls bar, shortcuts, selection, blurry zoom, performance, Movie Render Queue and Play In Editor."
 ---
 
@@ -45,7 +45,19 @@ Check that Fixed Resolution and **Pixel-Exact Zoom** are both on. If **Downrez**
 
 ## The color values differ from Nuke
 
-The eyedropper reads [display-referred values](06-rulers-and-eyedropper.md#what-the-values-mean), after tone mapping. Scene-linear values are not available.
+By default the eyedropper reads the colors on screen, after tonemapping. To compare with a linear EXR, switch it to [Before tonemapping](06-rulers-and-eyedropper.md#before-or-after-tonemapping). Those values include the camera exposure, but not bloom or color grading.
+
+## Compare is greyed out
+
+Take a snapshot first. If you already have one, its size differs from this viewport's render size: set the same W x H, or take a new snapshot.
+
+## The snapshot shows a different buffer or channel
+
+A snapshot keeps exactly what was on screen, including any [buffer or channel view](10-snapshot-and-buffers.md#snapshots-and-the-eyedropper-use-what-is-on-screen). Take it again with the view you want.
+
+## The snapshot looks noisier or softer than the live image
+
+It was probably taken before TSR and Lumen had settled. Wait a moment, then take it again.
 
 ## Why can't Downrez go below 1:4?
 
@@ -66,6 +78,10 @@ Yes. Each Cinematic Viewport keeps its own W x H, Downrez, rulers and on/off sta
 ## Is the plugin included in my packaged game?
 
 No. CineViewPlus is an editor-only plugin.
+
+## Why is there no channel menu?
+
+Channel display needs UE 5.8 or later. Unreal does not offer it in 5.6 and 5.7.
 
 ## Known limitations
 

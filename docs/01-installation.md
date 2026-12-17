@@ -1,7 +1,7 @@
 ---
 title: Installation
 nav_order: 2
-description: "Install CineViewPlus from Fab and enable it in Unreal Engine 5.6, 5.7 or 5.8. Editor-only code plugin for macOS and Windows, with no runtime impact."
+description: "Install CineViewPlus from Fab and enable it in Unreal Engine 5.6 to 5.9. Editor-only code plugin for macOS and Windows, with no runtime impact."
 ---
 
 # Installation
@@ -10,7 +10,7 @@ description: "Install CineViewPlus from Fab and enable it in Unreal Engine 5.6, 
 
 | | |
 |---|---|
-| Unreal Engine | 5.6, 5.7 or 5.8 |
+| Unreal Engine | 5.6, 5.7, 5.8 or 5.9 |
 | Type | Editor-only code plugin |
 | Runtime impact | None. The plugin is not part of packaged games |
 
