@@ -9,7 +9,7 @@ description: "Unreal Engine 5 plugin: 2D pan/zoom in the editor viewport without
 
 CineViewPlus is an editor plugin for Unreal Engine 5.6, 5.7, 5.8 and 5.9 that adds **2D pan/zoom** and a **fixed render resolution** to the Cinematic Viewport. Zoom into a detail of your shot without moving the camera or changing its focal length, and render the viewport at an exact size such as 1920x1080, whatever the size of the panel.
 
-If you know 2D Pan/Zoom in Maya or the viewer of a compositing application, it will feel familiar. Object selection and gizmos keep working at any zoom level.
+If you know 2D Pan/Zoom in Maya or the viewer of a compositing application, it will feel familiar. It works in a view locked to a camera or to Sequencer's camera cuts, and object selection and gizmos keep working at any zoom level.
 
 **[Get CineViewPlus on Fab](https://www.fab.com/listings/eff7b59d-3233-4b94-867d-9cb518eef07e)**
 

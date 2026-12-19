@@ -1,0 +1,25 @@
+{%- comment -%}
+  Just the Docs adds this file to the <head> of every page.
+  On the home page, describe the plugin as a software product (schema.org),
+  so search engines can show it as one.
+{%- endcomment -%}
+{%- if page.url == "/" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "CineViewPlus",
+  "alternateName": "CineViewPlus 2D Pan/Zoom for Unreal Engine",
+  "description": {{ page.description | jsonify }},
+  "applicationCategory": "DeveloperApplication",
+  "applicationSubCategory": "Unreal Engine editor plugin",
+  "operatingSystem": "Windows, macOS",
+  "softwareRequirements": "Unreal Engine 5.6, 5.7, 5.8 or 5.9",
+  "image": "{{ '/docs/images/hero.png' | absolute_url }}",
+  "url": "{{ '/' | absolute_url }}",
+  "downloadUrl": "https://www.fab.com/listings/eff7b59d-3233-4b94-867d-9cb518eef07e",
+  "author": { "@type": "Person", "name": "{{ site.author }}" },
+  "keywords": "Unreal Engine, 2D pan/zoom, viewport zoom, fixed viewport resolution, Cinematic Viewport, Sequencer, editor plugin"
+}
+</script>
+{%- endif -%}
