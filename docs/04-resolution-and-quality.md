@@ -1,10 +1,10 @@
 ---
-title: Resolution and quality
+title: Viewport resolution and quality
 nav_order: 5
 description: "Render the Unreal Engine viewport at a fixed resolution such as 1920x1080 or 2048x858, independent of the panel size, with downrez, scalability and Pixel-Exact Zoom."
 ---
 
-# Resolution and quality
+# Viewport resolution and quality
 
 ## Fixed Resolution
 

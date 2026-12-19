@@ -1,12 +1,12 @@
 ---
-title: Zoom and pan
+title: 2D zoom and pan
 nav_order: 6
-description: "Zoom and pan the rendered image in the Unreal Engine Cinematic Viewport, compositing-viewer style, without moving the camera: scroll wheel, middle-mouse pan, pixel-true 100%."
+description: "2D zoom and pan in the Unreal Engine Cinematic Viewport without moving the camera: scroll wheel zoom, middle-mouse pan, pixel-true 100%, selection and gizmos."
 ---
 
-# Zoom and pan
+# 2D zoom and pan in the Unreal Engine viewport
 
-Zoom and pan apply to the finished image. They do not move the camera and do not trigger any extra rendering. Safe frames, grids and other film overlays follow the image.
+Zoom and pan apply to the finished image. They do not move the camera, do not change its focal length, and do not trigger any extra rendering. Safe frames, grids and other film overlays follow the image.
 
 ## Zoom
 
