@@ -22,6 +22,19 @@ You are looking through a shot camera and want to inspect or adjust a small deta
 
 The camera position, rotation and focal length never change. No keys are added in Sequencer.
 
+## Zoom in a locked camera view
+
+When the viewport is locked to a camera, Unreal's own navigation moves the camera itself. CineViewPlus zooms the same way whether the view is free, piloting a camera or locked to Sequencer's camera cuts, and the zoom stays in place when the shot cuts to another camera.
+
+## Image zoom, not camera zoom
+
+CineViewPlus scales the finished image after rendering, like the viewer of a compositing application. Because the camera is never touched:
+
+- the perspective stays exactly that of the shot, with no distortion at any zoom level
+- safe frames, grids and letterbox masks stay aligned with the image
+- 100% shows one render pixel per physical screen pixel
+- zooming and panning cost no GPU time
+
 ## Move objects while zoomed in
 
 Clicking objects, box selection and gizmos work normally at any zoom and pan. You can place an object precisely against the frame of a locked camera, directly in the zoomed view.
@@ -41,6 +54,10 @@ No. It only changes your view in the editor. Movie Render Queue is independent o
 ### Can I go back to exactly 100%?
 
 Yes, with **Alt+Shift+T**. One render pixel then covers one physical screen pixel, including on high-DPI displays.
+
+### Which viewports and Unreal Engine versions does it work in?
+
+The Cinematic Viewport, in Unreal Engine 5.6, 5.7 and 5.8, on Windows and macOS. Default viewports are never affected.
 
 ### Does it work without a mouse wheel or middle button?
 
