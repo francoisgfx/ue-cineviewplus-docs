@@ -63,6 +63,14 @@ It was probably taken before TSR and Lumen had settled. Wait a moment, then take
 
 Unreal limits the preview screen percentage to 25 to 200%.
 
+## Can I zoom in the viewport without changing the camera or its focal length?
+
+Yes. CineViewPlus zooms the rendered image, not the camera. See [2D Pan/Zoom in the Unreal Engine viewport](../guides/2d-pan-zoom-unreal-engine.md).
+
+## Can I set the editor viewport to an exact resolution?
+
+Yes, in a Cinematic Viewport. See [Set a fixed viewport resolution in Unreal Engine](../guides/fixed-viewport-resolution-unreal-engine.md).
+
 ## Does it affect Movie Render Queue?
 
 No. Movie Render Queue is independent of CineViewPlus.
