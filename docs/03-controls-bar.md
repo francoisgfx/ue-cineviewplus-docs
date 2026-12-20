@@ -23,11 +23,12 @@ The on/off button is separate: the **CineVP** icon stays in the main viewport to
 | 7 | | **Eyedropper** | Turns color sampling on or off | [Eyedropper](06-rulers-and-eyedropper.md#eyedropper) |
 | 8 | Snapshot | **Take snapshot** | Keeps the image on screen | [Snapshots](10-snapshot-and-buffers.md#compare-with-a-snapshot) |
 | 9 | | **Compare** | Shows the snapshot while held | [Snapshots](10-snapshot-and-buffers.md#compare-with-a-snapshot) |
-| 10 | View | **Buffer** | Final image, or a buffer, Lumen or Nanite view | [Buffers](10-snapshot-and-buffers.md#view-a-buffer) |
-| 11 | | **Channel** (UE 5.8 and 5.9) | Shows one color channel | [Channels](10-snapshot-and-buffers.md#view-one-channel) |
-| 12 | Quality | **Zoom %** | Zoom levels and fit modes | [Zoom menu](05-zoom-and-pan.md#zoom-menu) |
-| 13 | | **Downrez** | Renders at 1:1 to 1:4 and upscales | [Downrez](04-resolution-and-quality.md#downrez) |
-| 14 | | **Scalability** | Sets the engine quality level | [Scalability](04-resolution-and-quality.md#scalability) |
-| 15 | Resolution | **W x H** | Fixed render size | [Resolution](04-resolution-and-quality.md#setting-the-resolution) |
-| 16 | | **Resolution readout** | `render size → displayed size` | [Readout](04-resolution-and-quality.md#resolution-readout) |
-| 17 | Under the image | **Color info** | Pixel position and color, before or after tonemapping | [Eyedropper](06-rulers-and-eyedropper.md#eyedropper) |
+| 10 | | **Wipe** | Shows the snapshot on one side of a movable line | [Wipe](10-snapshot-and-buffers.md#wipe-between-the-live-image-and-the-snapshot) |
+| 11 | View | **Buffer** | Final image, or a buffer, Lumen or Nanite view | [Buffers](10-snapshot-and-buffers.md#view-a-buffer) |
+| 12 | | **Channel** (UE 5.8 and 5.9) | Shows one color channel | [Channels](10-snapshot-and-buffers.md#view-one-channel) |
+| 13 | Quality | **Zoom %** | Zoom levels and fit modes | [Zoom menu](05-zoom-and-pan.md#zoom-menu) |
+| 14 | | **Downrez** | Renders at 1:1 to 1:4 and upscales | [Downrez](04-resolution-and-quality.md#downrez) |
+| 15 | | **Scalability** | Sets the engine quality level | [Scalability](04-resolution-and-quality.md#scalability) |
+| 16 | Resolution | **W x H** | Fixed render size | [Resolution](04-resolution-and-quality.md#setting-the-resolution) |
+| 17 | | **Resolution readout** | `render size → displayed size` | [Readout](04-resolution-and-quality.md#resolution-readout) |
+| 18 | Under the image | **Color info** | Pixel position and color, before or after tonemapping | [Eyedropper](06-rulers-and-eyedropper.md#eyedropper) |

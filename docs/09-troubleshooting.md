@@ -47,9 +47,13 @@ Check that Fixed Resolution and **Pixel-Exact Zoom** are both on. If **Downrez**
 
 By default the eyedropper reads the colors on screen, after tonemapping. To compare with a linear EXR, switch it to [Before tonemapping](06-rulers-and-eyedropper.md#before-or-after-tonemapping). Those values include the camera exposure, but not bloom or color grading.
 
-## Compare is greyed out
+## Compare or Wipe is greyed out
 
 Take a snapshot first. If you already have one, its size differs from this viewport's render size: set the same W x H, or take a new snapshot.
+
+## The wipe disappeared, but its button is still on
+
+The render size no longer matches the snapshot, for example after a W x H change, or after turning Fixed Resolution off. Set the same size again and the wipe comes back where it was, or take a new snapshot.
 
 ## The snapshot shows a different buffer or channel
 

@@ -1,7 +1,7 @@
 ---
 title: Snapshots and buffers
 nav_order: 8
-description: "Compare two versions of a shot in the Unreal Engine viewport with A/B snapshots, and view buffers, Lumen, Nanite and single color channels."
+description: "Compare two versions of a shot in the Unreal Engine viewport with A/B snapshots and a movable wipe, and view buffers, Lumen, Nanite and single color channels."
 ---
 
 # Snapshots and buffers
@@ -23,6 +23,28 @@ The snapshot follows your current zoom and pan, so you can compare a small detai
 - **Compare** is only available when the snapshot and the viewport have the same render size. With Fixed Resolution on, that means the same W x H.
 
 Pausing is not needed. If you pause before your change, the live image cannot update to show it.
+
+## Wipe between the live image and the snapshot
+
+**Wipe** (Alt+Shift+W) shows both images at once: the live image (**A**) on one side of a line and the snapshot (**B**) on the other. It is available as soon as **Compare** is.
+
+When you turn it on, the line is vertical through the center of the image, with A on the left and B on the right. Drag the handle on the line to change it:
+
+| Drag | Result |
+|---|---|
+| The ring in the center | Moves the line anywhere on the image |
+| The line itself | Slides the line sideways, keeping its angle |
+| The arm and its knob | Rotates the line. Hold Shift to snap to 45 degrees |
+| The arc and its knob | Blends B over A: 100% at the top end, 0% at the bottom |
+
+Double-click any part of the handle to reset the line: centered, vertical, B on the right, at 100%.
+
+- The line, handle and A/B tags follow your zoom and pan, so you can wipe across a small detail up close. The handle keeps its size on screen.
+- Dragging the handle never selects anything in the scene. Clicks anywhere else work as usual.
+- Hold **Compare** to see the whole snapshot. The wipe comes back when you release it.
+- Each viewport has its own wipe. It stays where you left it until you close Unreal.
+- If the render size changes, the wipe disappears but its button stays on. It comes back when the sizes match again, for example when you set the same W x H.
+- When you hide Unreal's viewport UI, the split image stays and the handle and tags disappear, for a clean capture.
 
 ## View a buffer
 
@@ -50,4 +72,4 @@ UE 5.6 and 5.7 have no channel display, so the menu does not appear there.
 
 The snapshot and the [eyedropper](06-rulers-and-eyedropper.md#eyedropper) work on the displayed image, including any buffer or channel view. For example, you can take a snapshot of **World Normal**, go back to **Final**, and compare the two.
 
-While you hold Compare with the keyboard, the eyedropper reads the snapshot's pixels. To read them [before tonemapping](06-rulers-and-eyedropper.md#before-or-after-tonemapping), that option must already be on when you take the snapshot. Otherwise it shows dashes.
+While you hold Compare with the keyboard, the eyedropper reads the snapshot's pixels. With the wipe on, it reads the snapshot on the B side when the blend is 50% or more, and the live image everywhere else. To read them [before tonemapping](06-rulers-and-eyedropper.md#before-or-after-tonemapping), that option must already be on when you take the snapshot. Otherwise it shows dashes.
