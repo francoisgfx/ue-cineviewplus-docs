@@ -1,6 +1,6 @@
 ---
 title: "Guide: 2D Pan/Zoom in the viewport"
-nav_order: 13
+nav_order: 14
 description: "How to zoom and pan in the Unreal Engine viewport without moving the camera or changing its focal length, like 2D Pan/Zoom in Maya."
 ---
 

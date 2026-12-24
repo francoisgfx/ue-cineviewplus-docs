@@ -1,6 +1,6 @@
 ---
 title: Support
-nav_order: 12
+nav_order: 13
 description: "How to get support for the CineViewPlus Unreal Engine plugin: report bugs and ask questions through GitHub Issues."
 ---
 

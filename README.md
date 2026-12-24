@@ -49,6 +49,7 @@ Default viewports are never affected. CineViewPlus only activates on Cinematic V
 8. [Settings](docs/07-settings.md)
 9. [Keyboard shortcuts](docs/08-keyboard-shortcuts.md)
 10. [Troubleshooting and FAQ](docs/09-troubleshooting.md)
+11. [Changelog](docs/11-changelog.md)
 
 Screenshots were taken in Unreal Engine 5.8 on macOS.
 

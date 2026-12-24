@@ -1,6 +1,6 @@
 ---
 title: "Guide: fixed viewport resolution"
-nav_order: 14
+nav_order: 15
 description: "How to set the Unreal Engine editor viewport to an exact resolution such as 1920x1080 or 4K, independent of the window size, and how it differs from r.ScreenPercentage."
 ---
 
