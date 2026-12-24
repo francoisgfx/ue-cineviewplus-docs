@@ -45,7 +45,11 @@ Check that Fixed Resolution and **Pixel-Exact Zoom** are both on. If **Downrez**
 
 ## The color values differ from Nuke
 
-By default the eyedropper reads the colors on screen, after tonemapping. To compare with a linear EXR, switch it to [Before tonemapping](06-rulers-and-eyedropper.md#before-or-after-tonemapping). Those values include the camera exposure, but not bloom or color grading.
+By default the eyedropper reads the final color, after tonemapping. To compare with a linear EXR, switch it to [Before tonemapping](06-rulers-and-eyedropper.md#before-or-after-tonemapping) and use the same exposure for the render. Bloom and color grading are not included.
+
+## The color values differ from Pixel Inspector
+
+Both are correct, but they can show different values of the same pixel. See [Compared with other tools](06-rulers-and-eyedropper.md#compared-with-other-tools).
 
 ## Compare or Wipe is greyed out
 

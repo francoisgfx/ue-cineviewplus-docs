@@ -19,6 +19,8 @@ Open **Edit > Editor Preferences > Plugins > CineViewPlus**.
 | **Downrez (Screen %)** | 100 | Scene render percentage, 25 to 200 |
 | **Pixel-Exact Zoom** | On | Hard square pixels above 100% zoom |
 | **Always Show Color Info** | Off | Keeps the [color info](06-rulers-and-eyedropper.md#eyedropper) under the image even when the eyedropper is off |
+| **Linear Float Values** | On | Eyedropper float without the display gamma. Off: the value on screen. See [Which value do I need?](06-rulers-and-eyedropper.md#which-value-do-i-need) |
+| **Include Exposure Before Tonemapping** | On | Eyedropper float before tonemapping, with the camera exposure. Off: the exposure is removed |
 | **Show Rulers** | Off | Rulers along the top and left of the image |
 
 **Fixed Resolution**, **Width**, **Height**, **Downrez** and **Show Rulers** are under **New Viewer Defaults**. They are the starting values for a Cinematic Viewport used for the first time. After that, each viewport keeps its own values, set from its controls bar.

@@ -26,14 +26,14 @@ The **Eyedropper** (Alt+Shift+E) reads the pixel under the cursor, about 10 time
 While it is on, the color info appears under the image, starting with a square of the color:
 
 ```
-X   960  Y   540 | R  0.502  G  0.545  B  0.620 | 128 139 158 | #808B9E   After tonemapping
+X   960  Y   540 |  0.216   0.259   0.344 | 127 138 157 | #7F8A9D   After tonemapping
 ```
 
 | Field | Content |
 |---|---|
 | Position | Render pixel, with 0, 0 at the top-left |
-| Float | Color as decimal numbers |
-| 8-bit | Color from 0 to 255 |
+| Float | Color as decimal numbers, in red, green and blue |
+| 8-bit | Color from 0 to 255, in red, green and blue |
 | Hex | The same color as a hex code |
 | Button | Reads colors [before or after tonemapping](#before-or-after-tonemapping) |
 
@@ -47,20 +47,54 @@ To hide the color info again, turn the eyedropper on and off. To keep it on scre
 
 ### Copy a value
 
-Click a field to copy it, for example `0.502, 0.545, 0.620` or `#808B9E`.
+Click a field to copy it, for example `0.216, 0.259, 0.344` or `#7F8A9D`.
 
 ### Before or after tonemapping
 
 Click the button at the end of the color info to switch. Each viewport remembers its choice.
 
-- **After tonemapping** (default): the color you see on screen, including any buffer or channel view. Float goes from 0 to 1.
-- **Before tonemapping**: the scene's linear light, with the camera exposure applied. Float can go above 1. The square, 8-bit and hex show the same color converted to sRGB, limited to 1.
+- **After tonemapping** (default): the final color, as shown on screen, including any channel view.
+- **Before tonemapping**: the scene's light, before Unreal's tone curve, bloom and color grading. Float can go above 1. The square, 8-bit and hex show the same color converted to sRGB, limited to 1.
 
-Values before tonemapping do not include bloom or color grading, which Unreal adds later. Because the exposure is applied, they match a linear EXR only if it was rendered with the same exposure.
-
-Unlit and some debug views have no tonemapping step. **Before tonemapping** then shows dashes.
+Buffer, Lumen and Nanite views have no tonemapping, so both choices give the same value there. Unlit and some debug views have no tonemapping step: **Before tonemapping** then shows dashes.
 
 **Before tonemapping** keeps one extra copy of the image in GPU memory, about 16 MB at 1080p and 66 MB at 4K.
+
+### Which value do I need?
+
+A pixel has more than one correct value. Screens need brightened numbers (gamma), while renderers and materials work with linear ones. For example, a linear 0.5 is shown on screen as 0.73, or 186 in 8-bit.
+
+| I want to... | View | Button | Read |
+|---|---|---|---|
+| Reuse a surface color in a material's Base Color | **Base Color** buffer | Either | Float |
+| Match the color I see, for example in Photoshop | Final | After | 8-bit or hex |
+| Compare with a linear EXR in Nuke | Final | Before | Float |
+| Check a normal, roughness or other data | That buffer | Either | Float, 8-bit or hex |
+
+Do not pick a Base Color from the Final image: it includes the lighting, so the material would be lit twice.
+
+To compare with an EXR, render it with the same exposure and without the tone curve.
+
+### Change what the float shows
+
+Two options in [Settings](07-settings.md) change the float. On the Final image, the square, 8-bit and hex stay the color on screen.
+
+In a buffer view (World Normal, Base Color, Roughness and the like), the 8-bit and hex are the float times 255, so all three give the value the buffer holds: an upward normal reads about 0.5, 0.5, 1, which is 127 127 255 and #7F7FFF. Only the square stays the color on screen.
+
+- **Linear Float Values** (on): turn it off to get the on-screen value, which is the color on screen in 8-bit divided by 255. In buffer views the 8-bit and hex change with it. Views that Unreal shows without gamma, such as Lumen and Nanite, do not change.
+- **Include Exposure Before Tonemapping** (on): turn it off to remove the camera exposure from the values before tonemapping.
+
+### Compared with other tools
+
+| Tool | What it shows | Same in CineViewPlus |
+|---|---|---|
+| Unreal Pixel Inspector, **Final Color** | Final color, linear | After, float |
+| Unreal Pixel Inspector, **Scene Color Before Tonemap** | Scene light, exposure removed | Before, float, with **Include Exposure Before Tonemapping** off |
+| Nuke, viewer color bar | The image's own values, not the viewer's display transform | Before, float, for a linear EXR |
+| Natron, color picker | Linear or on-screen, set by its **Linear color pickers** preference | Float, with **Linear Float Values** on or off |
+| Photoshop, 8-bit image | The file's values, from 0 to 255 | After, 8-bit |
+
+With auto exposure, the image keeps changing. Pixel Inspector follows it, while a color you clicked is kept, so use a fixed exposure to compare them.
 
 Alpha is not shown, because the viewport's alpha channel is not meaningful.
 

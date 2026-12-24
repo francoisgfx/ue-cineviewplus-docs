@@ -76,4 +76,4 @@ This copies each frame into an extra texture, only while the image is shown abov
 
 You can turn it off in [Settings](07-settings.md).
 
-![Same edge at 733%, Pixel-Exact Zoom on and off](images/pixel-exact-compare.png)
+![Same edge at 714%, Pixel-Exact Zoom on and off](images/pixel-exact-compare.png)

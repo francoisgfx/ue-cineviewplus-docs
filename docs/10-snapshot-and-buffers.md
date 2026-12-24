@@ -28,6 +28,8 @@ Pausing is not needed. If you pause before your change, the live image cannot up
 
 **Wipe** (Alt+Shift+W) shows both images at once: the live image (**A**) on one side of a line and the snapshot (**B**) on the other. It is available as soon as **Compare** is.
 
+![Wipe on: the live image with a recolored sphere and cube on the left (A), the snapshot on the right (B), with the handle on the line](images/wipe.png)
+
 When you turn it on, the line is vertical through the center of the image, with A on the left and B on the right. Drag the handle on the line to change it:
 
 | Drag | Result |
@@ -38,6 +40,8 @@ When you turn it on, the line is vertical through the center of the image, with 
 | The arc and its knob | Blends B over A: 100% at the top end, 0% at the bottom |
 
 Double-click any part of the handle to reset the line: centered, vertical, B on the right, at 100%.
+
+<video src="images/wipe.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Wipe handle: moving the line, blending B over A, rotating the line" style="max-width:100%"><a href="images/wipe.mp4">Wipe handle: moving the line, blending B over A, rotating the line</a></video>
 
 - The line, handle and A/B tags follow your zoom and pan, so you can wipe across a small detail up close. The handle keeps its size on screen.
 - Dragging the handle never selects anything in the scene. Clicks anywhere else work as usual.
